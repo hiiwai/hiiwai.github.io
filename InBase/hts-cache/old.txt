@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+12:28:21	519/519	---M--	200	added ('OK')	text/html	etag:%2203eaab4686c51:b85%22	http://www.neb.com/neb/inteins.html	Y:/InBase/InBase/www.neb.com/neb/inteins.html	(from )
+12:28:21	40/40	---M--	200	added ('OK')	text/plain	etag:%2282f83bdeebdfca1:b85%22	http://www.neb.com/robots.txt		(from )
+12:28:22	262/262	---M--	200	added ('OK')	text/html	etag:%223c42b1707fd0c71:b85%22	http://www.neb.com/neb/intein_empty_header.htm	Y:/InBase/InBase/www.neb.com/neb/intein_empty_header.htm	(from )

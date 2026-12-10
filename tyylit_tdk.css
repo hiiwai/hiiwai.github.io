@@ -1,0 +1,171 @@
+BODY {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; FONT-SIZE: 12px; BACKGROUND: #f0f1f2; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 100%; COLOR: #000; PADDING-TOP: 0px; FONT-FAMILY: arial, georgia, serif; HEIGHT: 100%; TEXT-ALIGN: center
+}
+.pohja {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND-IMAGE: url(../images/bg.gif); BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 746px; COLOR: #fff; PADDING-TOP: 0px; HEIGHT: auto; BACKGROUND-COLOR: #fff; TEXT-ALIGN: center; BORDER-RIGHT-WIDTH: 0px
+}
+.content {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px auto 10px; WIDTH: 744px; COLOR: #000; PADDING-TOP: 0px; HEIGHT: 100%; BACKGROUND-COLOR: #fff; TEXT-ALIGN: left
+}
+.dot {
+	BACKGROUND: url(../images/dot.gif); WIDTH: 17px
+}
+.languagefin {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_fin.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; COLOR: #000; PADDING-TOP: 0px; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}
+.languageswe {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_swe.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; WIDTH: 744px; COLOR: #000; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}
+.languageeng {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_eng.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; WIDTH: 744px; COLOR: #000; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}
+.logopohja {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_logo.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; PADDING-TOP: 0px; HEIGHT: 115px; BORDER-RIGHT-WIDTH: 0px
+}
+.tunnusvari {
+	BORDER-TOP-WIDTH: 0px; MARGIN-TOP: 22px; BORDER-LEFT-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; WIDTH: 36px; HEIGHT: 70px; BORDER-RIGHT-WIDTH: 0px
+}
+.liukuvari {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/liukuvari.gif) repeat-x; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; PADDING-TOP: 0px; HEIGHT: 4px; BORDER-RIGHT-WIDTH: 0px
+}
+.polku {
+	MARGIN: 1px 11px 3px; COLOR: #000; BACKGROUND-COLOR: #fff
+}
+.margin {
+	BACKGROUND: url(../images/bg_dot.gif); MARGIN: 22px 11px 15px; WIDTH: 722px
+}
+.menu A {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menu A:link {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menu A:active {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menu A:visited {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menuhover A {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menuhover A:link {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menuhover A:active {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menuhover A:visited {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menu A:hover {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.menuhover A:hover {
+	DISPLAY: block; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+.viiva {
+	WIDTH: 100%; COLOR: #fff; HEIGHT: 1px; BACKGROUND-COLOR: #999
+}
+.bottom {
+	MARGIN-BOTTOM: 20px; WIDTH: 401px; MARGIN-RIGHT: 0px
+}
+STRONG {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; WORD-SPACING: 0px; COLOR: #333; LETTER-SPACING: 0px; BACKGROUND-COLOR: #fff
+}
+P {
+	MARGIN-TOP: 15px; FONT-SIZE: 12px; MARGIN-BOTTOM: 1px; COLOR: #333; FONT-FAMILY: arial, georgia, serif; TEXT-ALIGN: left
+}
+TD {
+	MARGIN-TOP: 15px; FONT-SIZE: 12px; MARGIN-BOTTOM: 1px; COLOR: #333; FONT-FAMILY: arial, georgia, serif; TEXT-ALIGN: left
+}
+TR {
+	MARGIN-TOP: 15px; FONT-SIZE: 12px; MARGIN-BOTTOM: 1px; COLOR: #333; FONT-FAMILY: arial, georgia, serif; TEXT-ALIGN: left
+}
+LI {
+	MARGIN-TOP: 0px; LIST-STYLE-IMAGE: url(../images/bullet.gif); MARGIN-LEFT: -25px; MARGIN-RIGHT: 0px; PADDING-TOP: 0px; LIST-STYLE-TYPE: square
+}
+UL {
+	MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px
+}
+IMG {
+	BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; BORDER-BOTTOM-WIDTH: 0px; BORDER-RIGHT-WIDTH: 0px
+}
+H1 {
+	FONT-WEIGHT: normal; FONT-SIZE: 18px; MARGIN: 0px; COLOR: #666; FONT-FAMILY: arial, georgia, serif; BACKGROUND-COLOR: #fff
+}
+H2 {
+	MARGIN-TOP: 4px; FONT-WEIGHT: bold; FONT-SIZE: 14px; MARGIN-BOTTOM: 1px; COLOR: #666; FONT-FAMILY: arial, georgia, serif; BACKGROUND-COLOR: #fff
+}
+H3 {
+	MARGIN-TOP: 2px; FONT-WEIGHT: bold; FONT-SIZE: 12px; MARGIN-BOTTOM: 1px; COLOR: #333; FONT-FAMILY: arial, georgia, serif; BACKGROUND-COLOR: #fff
+}
+.search {
+	MARGIN-TOP: 9px; MARGIN-BOTTOM: 19px; WIDTH: 708px; MARGIN-RIGHT: 0px; TEXT-ALIGN: right
+}
+A {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #333399; FONT-FAMILY: arial, georgia, serif; TEXT-DECORATION: underline
+}
+A:active {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #333399; FONT-FAMILY: arial, georgia, serif; TEXT-DECORATION: underline
+}
+A:visited {
+	COLOR: #666699; TEXT-DECORATION: underline
+}
+A:hover {
+	COLOR: #666699; TEXT-DECORATION: underline
+}
+.kolumni {
+	BACKGROUND-IMAGE: url(../images/kolumni.gif); WIDTH: 349px; HEIGHT: 109px
+}
+.kolumnivasen {
+	FLOAT: left; WIDTH: 98px; HEIGHT: 107px
+}
+.kolumnioikea {
+	FLOAT: right; WIDTH: 251px; HEIGHT: 107px
+}
+.kanavat {
+	BACKGROUND-IMAGE: url(../images/kanava_pohja.gif); WIDTH: 314px; HEIGHT: 51px
+}
+.kanavavasen {
+	FLOAT: left; WIDTH: 126px; HEIGHT: 51px
+}
+.kanavaoikea {
+	FLOAT: right; WIDTH: 188px; HEIGHT: 51px
+}
+.kampukset {
+	BACKGROUND-IMAGE: url(../images/kampus_pohja.gif); WIDTH: 349px; HEIGHT: 53px
+}
+.kampusvasen {
+	FLOAT: left; WIDTH: 175px; HEIGHT: 53px
+}
+.kampusoikea {
+	FLOAT: right; WIDTH: 174px; HEIGHT: 53px
+}
+.otsakeiso {
+	FONT-WEIGHT: bold; FONT-SIZE: 20px; COLOR: #333333; FONT-STYLE: normal; FONT-FAMILY: arial, georgia, serif
+}
+.otsakepieni {
+	FONT-WEIGHT: bold; FONT-SIZE: 13px; COLOR: #666666; LINE-HEIGHT: 13px; FONT-STYLE: normal; FONT-FAMILY: arial, georgia, serif
+}
+.ylareuna {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN-LEFT: 1px; WIDTH: 744px; COLOR: #fff; PADDING-TOP: 0px; HEIGHT: auto; BACKGROUND-COLOR: #fff; TEXT-ALIGN: left
+}
+.sisalto {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN-LEFT: 1px; WIDTH: 744px; COLOR: #fff; PADDING-TOP: 0px; HEIGHT: auto; BACKGROUND-COLOR: #fff; TEXT-ALIGN: left
+}
+.alareuna {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN-LEFT: 1px; WIDTH: 744px; COLOR: #fff; PADDING-TOP: 0px; HEIGHT: 111px; BACKGROUND-COLOR: #fff; TEXT-ALIGN: left
+}
+.otsakepohja1 {
+	WIDTH: 314px
+}
+.languagefininactive {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_fin_inactive.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; COLOR: #000; PADDING-TOP: 0px; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}
+.languagesweinactive {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_swe_inactive.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; COLOR: #000; PADDING-TOP: 0px; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}
+.languageenginactive {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; BACKGROUND: url(../images/bg_language_eng_inactive.gif) no-repeat; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; WIDTH: 744px; COLOR: #000; PADDING-TOP: 0px; HEIGHT: 19px; BORDER-RIGHT-WIDTH: 0px
+}

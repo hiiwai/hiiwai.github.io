@@ -1,0 +1,69 @@
+.tunnusvari {
+	BACKGROUND-COLOR: #d88c02
+}
+.searchright {
+	BACKGROUND: #d88c02
+}
+.menu A {
+	BACKGROUND: #d88c02
+}
+.menu A:link {
+	BACKGROUND: #d88c02
+}
+.menu A:active {
+	BACKGROUND: #d88c02
+}
+.menu A:visited {
+	BACKGROUND: #d88c02
+}
+.menu A:hover {
+	BACKGROUND: #eca016
+}
+.menuhover A:hover {
+	BACKGROUND: #eca016
+}
+.menuhover {
+	BACKGROUND: #eca016
+}
+.searchright A {
+	BACKGROUND-COLOR: #d88c02
+}
+.searchright A:link {
+	BACKGROUND-COLOR: #d88c02
+}
+.searchright A:active {
+	BACKGROUND-COLOR: #d88c02
+}
+.searchright A:visited {
+	BACKGROUND-COLOR: #d88c02
+}
+.searchright A:hover {
+	BACKGROUND-COLOR: #eca016
+}
+#myMenu {
+	FONT: bold 12px Arial, Helvetica, sans-serif; COLOR: #fff; LIST-STYLE-TYPE: none
+}
+A.myMenu0 {
+	DISPLAY: block; BACKGROUND: #d88c02; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+A.myMenu0:visited {
+	DISPLAY: block; BACKGROUND: #d88c02; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+A.myMenu0:hover {
+	DISPLAY: block; BACKGROUND: #eca016; MARGIN-BOTTOM: 2px; FONT: bold 12px Arial, Helvetica, sans-serif; WIDTH: 192px; COLOR: #fff; PADDING-TOP: 2px; HEIGHT: 19px; TEXT-DECORATION: none
+}
+LI.myMenu0 {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; LIST-STYLE-IMAGE: url(../images/inviso.gif); PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; LIST-STYLE-TYPE: none
+}
+LI.myMenu1 {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; LIST-STYLE-IMAGE: url(../images/inviso.gif); PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; LIST-STYLE-TYPE: none; BACKGROUND-COLOR: #fff
+}
+A.myMenu1 {
+	PADDING-LEFT: 8px; FONT: 12px Arial, Helvetica, sans-serif
+}
+UL.myMenu0 {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; LIST-STYLE-TYPE: none
+}
+UL.myMenu1 {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; LIST-STYLE-IMAGE: url(../images/inviso.gif); PADDING-BOTTOM: 0px; MARGIN: 0px 0px 10px; PADDING-TOP: 0px; LIST-STYLE-TYPE: none
+}
