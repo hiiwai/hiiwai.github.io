@@ -1,0 +1,783 @@
+<html>
+
+<!-- Mirrored from tools.neb.com/inbase/submit.php by HTTrack Website Copier/3.x [XR&CO'2010], Thu, 22 Nov 2012 10:41:20 GMT -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>InBase, Submitting Intein Data</title>
+
+<style type="text/css">
+.formspec  { height:4px; width:4px; visibility:hidden }
+</style>
+
+<script language="javascript" type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+function showmailto(domain,name,text){
+  var receipt="";
+  var linktext="";
+  var domainname="";
+  var mailtotext="mailto:";
+
+  if (domain=="")
+    domainname="neb.com";
+  else
+    domainname=domain;
+
+  if (name=="")
+    receipt="info@";
+  else
+    receipt=name + "@";
+
+  if (text=="")
+    linktext = receipt + domainname;
+  else
+    linktext = text;
+
+  document.write("<a href=\"" + mailtotext + receipt + domainname + "\">" + linktext + "</a>");
+}
+/* the following function was added to fix the serarch case-sensitive issue
+   the query text is converted to all lower case before it is sent to Verity search page
+   dai -- 11/05/2004 */
+function queryToLower(fm){
+	fm.qt.value=fm.qt.value.toLowerCase();
+	return true;
+} 
+</script>
+
+<link rel="stylesheet" href="../../www.neb.com/nebecomm/stylesd41d.css?" type="text/css">
+		
+			<style>
+				ul{ margin-left : 15px; margin-top : 0px; margin-bottom : 10px; padding-left : 0px; padding-top : 0px; padding-bottom : 0px; }
+				ol{ margin-left : 10px; margin-top : 0px; margin-bottom : 10px; padding-left : 0px; padding-top : 0px; padding-bottom : 0px; }
+				li{ margin-left : 10px; padding-left : 0px; color : #000000; font-family : Verdana,  Arial, Helvetica, sans-serif; font-size : 10px; line-height:14px; }															
+			</style>	
+		
+</HEAD>
+<BODY class="bggrey" BGCOLOR="#FFFFFF" style="margin-left:0px; margin-top:0px;" onLoad="MM_preloadImages('../../www.neb.com/nebecomm/images/products_over.gif','../../www.neb.com/nebecomm/images/tech_reference_over.gif','../../www.neb.com/nebecomm/images/cust_svc_over.gif','../../www.neb.com/nebecomm/images/my_neb_account_over.gif','../../www.neb.com/nebecomm/images/contact_neb_over.gif','../../www.neb.com/nebecomm/images/about_us_over.gif','../../www.neb.com/nebecomm/images/sitemap_over.gif','../../www.neb.com/nebecomm/images/req_catalog_over.gif','../../www.neb.com/nebecomm/images/international_orders_over.gif','../../www.neb.com/nebecomm/images/freezer_program_over.gif','../../www.neb.com/nebecomm/images/quick_order_over.gif')">
+<a name="top"></a>
+<table cellpadding="0" cellspacing="0" border="0" width="760" bgcolor="#CCCCCC" ID="Table4">
+	<tr>
+		<td valign="top" width="145"><a href="http://www.neb.com/nebecomm/default.asp?"><img src="../../www.neb.com/nebecomm/images/neb_logo.gif" width="145" height="73" alt="New England Biolabs" border=0></a></td>
+		<td valign="top" width="398">
+			<table cellpadding="0" cellspacing="0" border="0" width="398" ID="Table5">
+				<tr>
+					<td colspan="10" valign="top" align="right" width="398" height="29" class="bodycopy">
+					  
+					    To access your account, <a href="https://www.neb.com/nebecomm/shopper_lookup.asp?target=mynebaccount%2Easp">log in</a> or <a href="https://www.neb.com/nebecomm/shopper_new.asp?target=&amp;First%5FTime=1">register</a>.
+					                               					</td>
+				</tr>
+
+				<tr>
+					<td valign="top" width="23"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="23" height="29" alt=""></td>
+					<td valign="top" width="1" bgcolor="#999999"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>
+					<td valign="top" width="95"><a href="http://www.neb.com/nebecomm/products/categories.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('products','','../../www.neb.com/nebecomm/images/products_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/products.gif" width="95" height="35" alt="Products" name="products" border="0"></a></td>
+					<td valign="top" width="1" bgcolor="#999999"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>
+					<td valign="top" width="97"><a href="http://www.neb.com/nebecomm/tech_reference/default.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('tech_reference','','../../www.neb.com/nebecomm/images/tech_reference_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/tech_reference_over.gif" width="97" height="35" alt="Technical Reference" name="tech_reference" border="0"></a></td>
+					<td valign="top" width="1" bgcolor="#999999"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>
+					<td valign="top" width="93"><a href="http://www.neb.com/nebecomm/customer_service.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('customer_service','','../../www.neb.com/nebecomm/images/cust_svc_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/cust_svc.gif" width="93" height="35" alt="Customer Service" name="customer_service" border="0"></a></td>
+					<td valign="top" width="1" bgcolor="#999999"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>
+					<td valign="top" width="85"><a href="https://www.neb.com/nebecomm/mynebaccount.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('my_neb','','../../www.neb.com/nebecomm/images/my_neb_account_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/my_neb_account.gif" width="85" height="35" alt="My NEB Account" name="my_neb" border="0"></a></td>
+					<td valign="top" width="1" bgcolor="#999999"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>
+				</tr>
+				<!--<tr>
+					<td valign="top" colspan="10"><img src="" width="1" height="9" alt=""></td>
+				</tr>-->
+			</table>	
+		</td>
+		<td valign="top" width="217">
+			<table cellpadding="0" cellspacing="0" border="0" width="217" ID="Table6">
+				<tr>
+					<td valign="top" align="center">
+						
+            <table cellpadding=0 cellspacing=0 border="0" width="157" ID="Table7">
+              <tr>
+								
+                <td valign="top" rowspan="2" width="20" align="right"><img src="../../www.neb.com/nebecomm/images/left_curve.gif" width="20" height="20"></td>
+								<td valign="middle" bgcolor="#ffffff" nowrap class="navlinks" height="19"><a href="http://www.neb.com/nebecomm/basket.asp?" class="navlinks">shopping 
+                  cart</a>&nbsp;<SPAN style="color:#999999">|</span>&nbsp;<a href="https://www.neb.com/nebecomm/shopper_lookup.asp?target=mynebaccount%2Easp" class="navlinks">log in</a></td>
+                <td valign="top" rowspan="2" width="23"><img src="../../www.neb.com/nebecomm/images/right_curve.gif" width="23" height="20"></td>
+							</tr>
+							<tr>
+								<td valign="top" bgcolor="#C0C0C0" height="1"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="1" alt=""></td>							
+							</tr>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td valign="top"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="217" height="15" alt=""></td>
+				</tr>
+				<tr>
+					<td valign="top" align="center">
+						<table cellpadding=0 cellspacing=0 border="0" ID="Table8">
+							<form onSubmit="return(queryToLower(this));" ID="Form1" action="http://search.neb.com/query.html?qs=primarycategory:"restriction endonucleases"" method="GET">
+              					<tr>
+									<td valign="middle"><img src="../../www.neb.com/nebecomm/images/search.gif" width="40" height="9"></td>
+									<td valign="middle" class="navlinks"><input type="text" size="15" class="bodycopy" ID="qt" NAME="qt" maxlength="35"></td>
+									<td valign="middle"><input type="image" src="../../www.neb.com/nebecomm/images/go.gif" border="0" vspace="3" ID="Image1" NAME="Image1"></td>
+								</tr>
+							</form>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" colspan="3" bgcolor="#999999">
+			<table cellpadding="0" cellspacing="0" border="0" width="760" ID="Table9">
+				<tr>
+					<td valign="top" width="22"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="22" height="19" alt=""></td>
+					<td valign="top" width="66"><a href="http://www.neb.com/nebecomm/customer_service.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('contact_neb','','../../www.neb.com/nebecomm/images/contact_neb_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/contact_neb.gif" width="66" height="19" alt="Contact NEB" name="contact_neb" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="49"><a href="http://www.neb.com/nebecomm/about.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('about_us','','../../www.neb.com/nebecomm/images/about_us_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/about_us.gif" width="49" height="19" alt="About Us" name="about_us" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="45"><a href="http://www.neb.com/nebecomm/sitemap.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('site_map','','../../www.neb.com/nebecomm/images/sitemap_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/sitemap.gif" width="45" height="19" alt="Site Map" name="site_map" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="102"><a href="http://www.neb.com/nebecomm/neb_mail_form.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('request_catalog','','../../www.neb.com/nebecomm/images/req_catalog_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/req_catalog.gif" width="102" height="19" alt="Request a Catalog" name="request_catalog" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="24"><a href="http://www.neb.com/nebecomm/oem.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('oem','','../../www.neb.com/nebecomm/images/oem_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/oem.gif" width="24" height="19" alt="OEM at NEB" name="oem" border="0"></a></td>
+                    <td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="24"><a href="http://www.neb.com/nebecomm/iso.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('iso','','../../www.neb.com/nebecomm/images/iso_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/iso.gif" width="24" height="19" alt="ISO" name="iso" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="74"><a href="http://www.neb.com/nebecomm/international.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('international_orders','','../../www.neb.com/nebecomm/images/international_orders_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/international_orders.gif" width="74" height="19" alt="International Orders" name="international_orders" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="90"><a href="http://www.neb.com/nebecomm/freezer_intro.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('freezer_program','','../../www.neb.com/nebecomm/images/freezer_program_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/freezer_program.gif" width="90" height="19" alt="Freezer Program" name="freezer_program" border="0"></a></td>
+					<td valign="top" width="21"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="21" height="1" alt=""></td>
+					<td valign="top" width="64"><a href="http://www.neb.com/nebecomm/quick_order.asp?"  onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('quick_order','','../../www.neb.com/nebecomm/images/quick_order_over.gif',1)"><img src="../../www.neb.com/nebecomm/images/quick_order.gif" width="64" height="19" alt="Quick Order" name="quick_order" border="0"></a></td>
+					<td valign="top" width="32"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="32" height="1" alt=""></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+
+
+<!-- Header ends, body starts here... -->
+
+<table cellpadding="0" cellspacing="0" border="0" width="760" ID="Table4">
+	<tr>
+		<td valign="top" width="23"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="23" height="19" alt=""></td>
+		
+		<!-- changed width from 529 to 629 in both td and table tags, 6/22/04, dai -->
+		<td valign="top" width="629">
+			<table cellpadding="0" cellspacing="0" border="0" width="629" ID="Table1">
+				<tr>
+					<td valign="top" width="738"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="529" height="6" alt=""></td>
+				</tr>
+				<tr>
+					<td valign="middle" class="breadcrumbs" width="738"><a target=_parent href="http://www.neb.com/nebecomm/default.asp?" class="breadcrumbs">Home</a>&nbsp;&gt;&nbsp;<a target=_parent href="http://www.neb.com/nebecomm/tech_reference/default.asp?" class="breadcrumbs">Technical Reference</a>&nbsp;&gt;&nbsp;<a href="index.html" class="breadcrumbs">InBase</a>&nbsp;&gt;&nbsp;<span class="breadcrumbson">Submitting Intein Data</span></td>			</tr>
+			<tr>
+				<td valign="top"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="10" height="13" alt=""></td>
+			</tr>
+			<tr>
+				<td valign="middle" class="pagehead">InBase, The Intein Database: Submitting Intein Data (THIS IS NO LONGER AVAILABLE)</td>
+			</tr>
+						<tr>
+				<td valign="top"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="10" height="10" alt=""></td>
+			</tr>
+			
+		</table>
+				
+			<table cellpadding="0" cellspacing="0" border="0" ID="Table2">
+				<tr>
+					<td align=left><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="" height="1" alt=""></td>
+				</tr>
+				<tr>				
+					<td class="bodycopy">
+
+<a name=top></a>
+<style type="text/css">
+<!--
+td,th{
+	color : #000000;
+	font-family : Verdana, Arial, Helvetica, sans-serif;
+	font-size : 10px;
+	line-height : 14px;
+	text-decoration : none;
+}
+//-->
+</style>
+
+
+
+<FORM action="http://tools.neb.com/inbase/submit.php" method="post">
+
+<P>
+<HR>
+<B><FONT COLOR="#AF0000">Inteins may be submitted confidentially or
+publicly. You will be notified if another person has submitted the
+same intein. </FONT></B><p></P>
+
+<P>The Intein Registry Curator adds new information to intein records
+as submitted and attempts to fill in all fields if not provided by
+the contributor. The 'Initially Contributed by' field only indicates
+the person who made the initial submission or the name of the
+scientist associated with the intein if the submission is made by the
+curator. The 'Independently Found by' field indicates that another
+person has independently identified and submitted information about
+an intein prior to publication or release in the database. Updates
+are acknowledged in the 'Reference' and 'Comments' fields.</P>
+
+<P><FONT COLOR="#AF0000">Researchers should be aware that once an
+intein sequence is available in a public database, it may be
+identified and submitted by anyone searching databases for inteins. I
+therefore urge the initial discoverer to submit his or her entry as
+soon as possible to avoid seeing their intein submitted by another
+party - don't forget that you can ask to have your submission held
+for as long as you like or until another party submits it (at which
+time I will contact you).</FONT>
+<HR>
+<p></P>
+
+<H5>Submitting Intein Data</H5>
+
+<img SRC="" WIDTH="31" HEIGHT="12">InBase now includes intein amino acid sequences.
+<H5>I. Send comments and submit data to the Intein Registry Curator,
+Francine Perler, at:</H5>
+
+<DL>
+   <DD>Dr. Francine Perler is no longer working on InBase, Unfortunately. There is no update since 2005
+   
+   
+   
+   
+</DL>
+
+<H5>II. Submitting a new intein: (no longer available)</H5>
+
+<P><B>Step 1: </B>The preferred method of submission is by electronic
+submission using the form below or by email. Email inbase@neb.com to
+receive an email or Word (Mac) copy of the submission form.
+Alternatively, mail information by hard copy or Fax (please mail a
+copy of the Fax to insure accurate reading of your entry).</P>
+
+<P><B><FONT COLOR="#00AF00">Step 2: </FONT></B><FONT
+COLOR="#00AF00">Send a Bestfit or Blast type amino acid lineup for
+your new intein (complete precursor) vs. an inteinless homolog
+showing the insertion of the intein sequence.</FONT></P>
+
+<P><B>Step 3</B>: Fill in the following questionnaire and hit the
+submit button. Note that full explanations of each section are listed
+after the form and examples are given for each section based on the
+Tli Pol-1 intein - Clicking on the query name will automatically
+shift to the explanation.</P>
+
+<P><TABLE BORDER=0 valign=top>
+   <TR>
+      <TD WIDTH=153>
+         <P><B>Query</B>
+      </TD><TD WIDTH=324>
+         <P><B>Response</B>
+      </TD><TD>
+         <P><B>(Sample Response)</B>
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>A. <A HREF="#A.">Intein Name</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="intein_name" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Tli Pol-1)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>B. <A HREF="#B.">Prototype Allele</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="allele" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Tli Pol-1)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>C. <A HREF="#C.">Extein name</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="extein" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(DNA polymerase)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>D. <A HREF="#D.">Intein Class</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="intein_class" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Experimental)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>E. <A HREF="#E.">Organism Name</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="organism_name" VALUE="" SIZE=50>
+      
+      </TD><TD>
+         <P>(Thermococcus litoralis)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>F. <A HREF="#F.">Organism Description</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="organism_des" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Thermophile)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>G. <A HREF="#G.">Domain of Life</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="domain" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Archaea)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>H. <A HREF="#H.">Endo Activity</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="endo_activity" VALUE="" SIZE=50>
+      
+      </TD><TD>
+         <P>(PI-TliII)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>I. <A HREF="#I.">Endo Motif</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="endo_motif" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(DOD)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>J. <A HREF="#J.">Location in extein (aa preceding
+         intein)</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="location" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(N494)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>K. <A HREF="#K.">Insert Site</A> :
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="insert" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(pol-b, Pol Motif B)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>L. <A HREF="#L.">Intein size (aa)</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="intein_size" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(538)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>M. <A HREF="#M.">N-terminal Splice Junction</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="n_terminal" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(RQRAIKLLAN/S)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>N. <A HREF="#N.">C-terminal Splice Junction</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="c_terminal" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(HN/SYYGYMGYPK)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>O. <A HREF="#O.">Accession No</A>.:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="accession_no" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(S42459 in NCBI/protein)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>P. <A HREF="#P.">Intein aa Sequence</A>.:
+      </TD><TD WIDTH=324>
+         <P><TEXTAREA NAME="sequence" ROWS=8 COLS=50></TEXTAREA>	
+      </TD><TD>
+         <P>(In FASTA format)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>Q. <A HREF="#Q.">Initially Contributed by</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="contributed" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(Francine B. Perler)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>R. <A HREF="#R.">Contributor's Address: (optional)</A>:
+      </TD><TD WIDTH=324>
+         <P><TEXTAREA NAME="address" ROWS=5 COLS=50></TEXTAREA>
+      </TD><TD>
+         <P>
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>S. <A HREF="#S.">Contributor's Phone No. (optional)</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="phone" VALUE="" SIZE=20>
+      </TD><TD>
+         <P>(1-978-9275054)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>T. <A HREF="#T.">Contributor's Fax No. (optional)</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="fax" VALUE="" SIZE=20>
+      </TD><TD>
+         <P>(1-978-921-1350)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>U. <A HREF="#U.">Contributor's Email address:</A>
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="email" VALUE="" SIZE=30><B><FONT
+         COLOR="#AF0000">MANDATORY</FONT></B>
+      </TD><TD>
+         <P>(inbase@neb.com)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>V. <A HREF="#V.">Independently Found by</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="found" VALUE="" SIZE=30>
+      </TD><TD>
+         <P>(To be filled in by Curator)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>W. <A HREF="#W.">Comments</A>:
+      </TD><TD WIDTH=324>
+         <P><TEXTAREA NAME="comments" ROWS=7 COLS=50></TEXTAREA>
+      </TD><TD>
+         <P>
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>X. <A HREF="#X.">Block A</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_a" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(SILPNEWLPIIEN 13)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>Y. <A HREF="#Y.">Block B</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_b" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(GRKINITAGHSLFT 100)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>Z. <A HREF="#Z.">Block C</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_c" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(LLGYYVSEG 290)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AA. <A HREF="#AA.">Block D</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_d" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(NKRIPSVI 365)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AB. <A HREF="#AB.">Block E</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_e" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(FLEAYFTGDG 385)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AC. <A HREF="#AC.">Block H</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_h" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(TKSELLANQLVFLLNSLGI 415)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AD. <A HREF="#AD.">Block F</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_f" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(YVYDLSVEDNENFL 528)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AE. <A HREF="#AE.">Block G</A>:
+      </TD><TD WIDTH=324>
+         <P><INPUT TYPE="text" NAME="block_g" VALUE="" SIZE=50>
+      </TD><TD>
+         <P>(GLLYAHNS 539)
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AF. <A HREF="#AF.">Date Submitted</A>:
+      </TD><TD WIDTH=324>
+         <P><SCRIPT language="JavaScript">var d = new Date();
+         //document.write(d.toLocaleString());
+	 var m = new Array("Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec");
+	 var datestr = (d.getMonth()+1)+"/"+d.getDate()+"/"+d.getFullYear();
+	 document.write(m[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear());
+	 document.write('<input type="hidden" name="date_submitted" value="'+datestr+'">');
+	 </SCRIPT>
+      </TD><TD>
+         <P>
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AG. <A HREF="#AG.">References</A>:
+      </TD><TD WIDTH=324>
+         <P><TEXTAREA NAME="references" ROWS=7 COLS=50></TEXTAREA>
+      </TD><TD>
+         <P>(Perler, PNAS, 1992, (in press))
+      </TD></TR>
+   <TR>
+      <TD VALIGN=top WIDTH=153>
+         <P>AH. <A HREF="#AH.">Allele Group</A>:
+      </TD><TD WIDTH=324>
+         <P><TEXTAREA NAME="allele_group" ROWS=7 COLS=50></TEXTAREA>
+      </TD><TD>
+         <P>(Tli Pol-1, pol-b)
+      </TD></TR>
+</TABLE>
+
+<input type="text" name="formspec" class="formspec" size="6">
+
+<table border=0 cellpadding=5 cellspacing=5><tr>
+<td><INPUT TYPE="submit" VALUE="Submit"></td>
+<td><INPUT TYPE="reset" VALUE="Reset"></td>
+</tr></table>
+
+</form>
+
+<P><B>Explanations</B>:</P>
+
+<P><A NAME="A."></A><B>A. Intein Name: </B>Tli pol-1. The intein name
+should consist of a 3 letter organism specification, where the first
+letter is the first letter of the Genus (Thermococcus) and the second
+and third letters are a Species designation (litoralis). The organism
+abbreviation is then followed by an abbreviation for the extein gene
+(Pol). If more than 1 intein is present in a gene, they should be
+numbered in order of appearance from the N- to C-terminus. For organisms 
+with only a genus designation and an isolate code, such as Psp
+Pol or Tsp Pol inteins, include a strain designation - Example:
+Psp-KOD Pol.</P>
+
+<P><A NAME="B."></A><B>B. Prototype Allele:</B> List the prototype
+intein, which is the first intein identified at the identical extein
+insertion site in an extein homolog. See the
+<A HREF="list_alleles.html">Intein Allele page</A> for a current
+list of intein alleles and their prototype intein. If this intein is a
+member of a new allele group, list the first example of this allele
+as the prototype and in the 'Allele Group' field (See AG. below)
+indicate 'New' followed by the intein homolog.</P>
+
+<P><A NAME="C."></A><B>C. Extein name:</B> Full extein gene or
+protein product name.</P>
+
+<P><A NAME="D."></A><B>D. Intein Class: </B>List as EXPERIMENTAL if
+you have demonstrated the presence of the spliced product either by
+Western blot or staining of a SDS-PAGE gel. List as THEORETICAL if
+you have not demonstrated the presence of the spliced product.</P>
+
+<P><A NAME="E."></A><B>E. Organism Name: </B>List full genus and
+species name including isolate or strain designation.</P>
+
+<P><A NAME="F."></A><B>F. Organism Description: </B>Include a
+descriptive term for the organism such as Thermophile, Red alga,
+phage, Cyanobacterium, human pathogen, etc.</P>
+
+<P><A NAME="G."></A><B>G. Domain of Life: </B>Choose from: Eucarya,
+Eubacteria or Archaea</P>
+
+<P><A NAME="H."></A><B>H. Endo Activity: </B>If endonuclease activity
+has been demonstrated, list endonuclease name. Convention dictates that the
+endonuclease name is preceded by the 'PI-' prefix.</P>
+
+<P><A NAME="I."></A><B>I. Endo Motif:</B> List: 'DOD' if a member of
+the LAGLIDADG or dodecapeptide motif family; 'HNH' if a member of the
+HNH family; 'none' if no large insert is present between intein
+Blocks B and F; and 'unknown' if a large insert (&gt;100 aa) is
+present that doesn't have any of the known homing endonuclease
+signature motifs. Leave blank if you are not sure.</P>
+
+<P><A NAME="J."></A><B>J. Location in extein (aa preceding
+intein):</B> List the amino acid preceding the intein (using the
+single letter code) and its position in the extein, with amino acid 1
+being the initiating Met of the extein gene.</P>
+
+<P><A NAME="K."></A><B>K. Insert Site:</B> Include the insertion site
+name consisting of the abbreviated extein name and an alphabetic
+designation for insertion sites in that extein, taking into account
+the previously identified insertion sites in extein homologs. Also
+list notable landmarks like motifs or active site residues.</P>
+
+<P><A NAME="L."></A><B>L. Intein size (aa):</B> List the number of
+amino acids in the intein, <B>not</B> including the C-extein S/T/C.
+</P>
+
+<P><A NAME="M."></A><B>M. N-terminal Splice Junction</B>: Last 10
+N-extein residues/intein N-terminus (single letter code).</P>
+
+<P><A NAME="N."></A><B>N. C-terminal Splice Junction:</B> Last 2
+amino acids of the intein/first 10 amino acids of the C-extein
+(single letter code).</P>
+
+<P><A NAME="O."></A><B>O. Accession No.:</B> Indicate the database
+associated with the accession number. If the accession number refers
+to a large, multi-gene nucleotide sequence, also use ORF designation
+if possible.  The amino acid sequence of the full extein is the preferred 
+accession number.</P>
+
+<P><A NAME="P."></A><B>P. Intein aa sequence:</B> Please use the single 
+letter aa code and 
+submit in FASTA format. Any comment line should begin with ">". You 
+can choose to include the +1 and -1 extein residues, just the intein 
+sequence, or both sequences. Please indicate the accession number of 
+the submitted sequence.
+</P>
+
+<P><A NAME="Q."></A><B>Q. Initially Contributed by:</B> Your name
+</P>
+
+<P><A NAME="R."></A><B>R. Contributor's Address:</B> Optional</P>
+
+<P><A NAME="S."></A><B>S. Contributor's Phone No.:</B> Optional</P>
+
+<P><A NAME="T."></A><B>T. Contributor's Fax No.:</B> Optional</P>
+
+<P><A NAME="U."></A><B>U. Contributor's Email address:</B> <B><FONT
+COLOR="#AF0000">Mandatory</FONT></B></P>
+
+<P><A NAME="V."></A><B>V. Independently Found by:</B> To be filled in
+by the Curator</P>
+
+<P><A NAME="W."></A><B>W. Comments:</B> Any comment that you think
+people will find useful, especially missing conserved residues or
+motifs. Try to be brief.</P>
+
+<P><A NAME="X."></A><B>X. Block A:</B> List the 13 amino acids in Block
+A and indicate the number of the last residue in the block when the
+first intein residue is #1. Instructions for identifying intein motifs 
+are found on the <A HREF="identify.html">Conserved Intein Features - Do you Have an Intein?</A>page.</P>
+
+<P><A NAME="Y."></A><B>Y. Block B:</B> List the 14 amino acids in Block
+B and indicate the number of the last residue in the block when the
+first intein residue is #1.</P>
+
+<P><A NAME="Z."></A><B>Z. Block C:</B> List the 9 amino acids in Block
+C and indicate the number of the last residue in the block when the
+first intein residue is #1.</P>
+
+<P><A NAME="AA."></A><B>AA. Block D:</B> List the 8 amino acids in Block
+D and indicate the number of the last residue in the block when the
+first intein residue is #1.</P>
+
+<P><A NAME="AB."></A><B>AB. Block E:</B> List the 10 amino acids in
+Block E and indicate the number of the last residue in the block when
+the first intein residue is #1.</P>
+
+<P><A NAME="AC."></A><B>AC. Block H:</B> List the 19 amino acids in
+Block H and indicate the number of the last residue in the block when
+the first intein residue is #1.</P>
+
+<P><A NAME="AD."></A><B>AD. Block F:</B> List the 14 amino acids in
+Block F and indicate the number of the last residue in the block when
+the first intein residue is #1.</P>
+
+<P><A NAME="AE."></A><B>AE. Block G:</B> List the 8 amino acids in
+Block G and indicate the number of the last residue in the block when
+the first intein residue is #1.</P>
+
+<P><A NAME="AF."></A><B>AF. Date Submitted:</B> Date submitted</P>
+
+<P><A NAME="AG."></A><B>AG. References:</B> List all references
+associated with this intein, including papers in press.</P>
+
+<P><A NAME="AH."></A><B>AH. Allele Group:</B> If this intein is a
+member of an already identified allele group, use that allele group
+name. If this is a new allele group, indicate 'New' followed by the
+other intein homolog. The Allele Group is similar to the prototype 
+allele designation, but it includes the extein insertion site designation 
+and is listed in the <A HREF="list_alleles.html">"Intein Alleles"</a> page.</P>
+
+					</td>
+				</tr>
+			</table>
+
+<hr>
+<i>Last database update: 11/05/10</i>
+		<p align="center"><center><table border=1 cellpadding=2 cellspacing=0>
+		<tr>
+		  <td nowrap align="center"><a href="index.html">InBase Home</a></td>
+		  <td nowrap align="center"><a href="intro.html">Background Info</a></td>
+		  <td nowrap align="center"><a href="mech.html">Splicing mechanism</a></td>
+		  <td nowrap align="center"><a href="motifs_splice.html">Splicing motifs</a></td>
+		  <td nowrap align="center"><a href="motifs_endo.html">DOD Endo motifs</a></td>
+		</tr><tr>
+		  <td nowrap align="center"><a href="list.html">Intein registry</a></td>
+		  <td nowrap align="center"><a href="list_alleles.html">Intein alleles</a></td>
+		  <td nowrap align="center"><a href="list_prop.html">Selected properties</a></td>
+		  <td nowrap align="center"><a href="http://tools.neb.com/~vincze/blast/index.php?blastdb=inbase">Blast against InBase</a></td>
+		  <td nowrap align="center">&nbsp;</td>
+		</tr><tr>
+		  <td nowrap align="center"><a href="identify.html">Do you have an intein?</a></td>
+		  <td nowrap align="center"><a href="submit.html">Submitting data</a></td>
+		  <td nowrap align="center"><a href="bibliog.html">Bibliography</a></td>
+		  <td nowrap align="center"><a href="links.html">Intein links</a></td>
+		  <td nowrap align="center"><a href="http://www.neb.com/" target="_parent">NEB Home</a></td>
+		</tr>
+		</table>
+		</center></p>
+		
+			<table cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td valign="top"><img src="../../www.neb.com/nebecomm/images/spacer.gif" width="1" height="20" alt=""></td>
+				</tr>
+				<tr>
+					<td valign="top" nowrap><a target=_parent href="http://www.neb.com/nebecomm/privacy.asp?find%5Fcategory=&amp;find%5Fdescription=&amp;find%5Fpart%5Fdesc="><img src="../../www.neb.com/nebecomm/images/privacy.gif" width="271" height="8" border=0></a></td>
+				</tr>
+			</table>
+
+		</td>
+	</tr>
+</table>
+
+</body>
+
+<!-- Mirrored from tools.neb.com/inbase/submit.php by HTTrack Website Copier/3.x [XR&CO'2010], Thu, 22 Nov 2012 10:41:20 GMT -->
+</html>
