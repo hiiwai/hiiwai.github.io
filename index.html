@@ -21,24 +21,33 @@
   .headbar{max-width:720px; margin:0 auto; padding:40px 24px 28px;}
   h1{font-size:28px; margin:0 0 4px;}
   .role{color:var(--muted); font-size:16px; margin:0;}
-  nav{margin-top:22px;}
+  nav{margin-top:22px; display:flex; flex-wrap:wrap; gap:8px;}
   nav a{
-    color:var(--accent); text-decoration:none; font-size:14px; margin-right:18px;
-    padding-bottom:3px; border-bottom:2px solid transparent;
+    color:#fff; background:var(--accent); text-decoration:none; font-size:14px; font-weight:600;
+    padding:8px 13px; border-radius:6px;
   }
-  nav a:hover{border-bottom-color:var(--accent);}
+  nav a:hover{background:#244a70;}
+  nav a::after{content:" \2192";}
   main{padding:36px 0 56px;}
   section{margin-bottom:40px;}
-  h2{font-size:18px; margin:0 0 14px; color:var(--ink);}
+  h2{font-size:18px; margin:0 0 10px; color:var(--ink); padding-bottom:8px; border-bottom:2px solid var(--accent); display:inline-block;}
   p{margin:0 0 14px; font-size:15px;}
-  ul.services{list-style:none; margin:0; padding:0;}
+  ul.services{list-style:none; margin:0; padding:0 0 0 6px;}
   ul.services li{
-    padding:12px 0; border-top:1px solid var(--line); font-size:15px;
+    position:relative; padding:9px 0 9px 22px; font-size:15px;
+    border-bottom:1px solid var(--line);
   }
-  ul.services li:last-child{border-bottom:1px solid var(--line);}
+  ul.services li::before{
+    content:""; position:absolute; left:2px; top:17px; width:7px; height:7px;
+    border-radius:50%; background:var(--accent);
+  }
   .contact-grid{display:flex; flex-wrap:wrap; gap:28px;}
   .contact-grid div{min-width:220px;}
   .contact-grid strong{display:block; font-size:13px; color:var(--muted); font-weight:600; margin-bottom:4px; text-transform:uppercase; letter-spacing:.03em;}
+  table.data{border-collapse:collapse; width:100%; font-size:15px; margin-bottom:8px;}
+  table.data th{text-align:left; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; padding:8px 10px 8px 0; border-bottom:2px solid var(--line);}
+  table.data td{padding:8px 10px 8px 0; border-bottom:1px solid var(--line); vertical-align:top;}
+  h3{font-size:15px; margin:22px 0 6px; color:var(--muted);}
   a{color:var(--accent);}
   footer{border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:13px;}
 </style>
@@ -51,8 +60,12 @@
     <p class="role">Inteins &middot; Biomolecular NMR &middot; Protein Engineering</p>
     <p class="role">Protein splicing, protein ligation and NMR</p>
     <nav>
-      <a href="publications.html">Publications</a>
+      <a href="https://hiiwai.github.io/publications.html">Publications</a>
       <a href="https://www.addgene.org/Hideo_Iwai/">Plasmids</a>
+      <a href="https://hiiwai.github.io/results.html">Results</a>
+      <a href="https://hiiwai.github.io/myself.html">About</a>
+      <a href="https://hiiwai.github.io/tools.html">Tools</a>
+      <a href="https://hiiwai.github.io/links.html">Links</a>
     </nav>
   </div>
 </header>
@@ -60,11 +73,11 @@
 <main class="wrap">
 
   <section>
-    <h2>Resources</h2>
+    <h2>Intein resources</h2>
     <ul class="services">
       <li><a href="http://inbase.ligsciss.com">InBase 2.0 beta</a> (not maintained)</li>
-      <li><a href="./InBase/tools.neb.com/inbase/index.html">InBase (Legacy from NEB)</a></li>
-      <li><a target="_blank" href="https://www.amazon.co.jp/gp/search?ie=UTF8&amp;tag=hiwai-22&amp;linkCode=ur2&amp;linkId=a67f83aba34711e06dba6ad90dc3841f&amp;camp=247&amp;creative=1211&amp;index=english-books&amp;keywords=inteins">Books for inteins</a></li>
+      <li><a href="https://hiiwai.github.io/InBase/tools.neb.com/inbase/index.html">InBase (Legacy from NEB)</a></li>
+      <li><a target="_blank" href="https://www.amazon.co.jp/gp/search?ie=UTF8&amp;tag=hiwai-22&amp;linkCode=ur2&amp;linkId=a67f83aba34711e06dba6ad90dc3841f&amp;camp=247&amp;creative=1211&amp;index=english-books&amp;keywords=inteins">Books on inteins</a></li>
     </ul>
   </section>
 
@@ -73,8 +86,8 @@
     <p>Available for consulting and collaboration on:</p>
     <ul class="services">
       <li>Segmental isotopic labeling of proteins</li>
-      <li>Protein ligation by trans-splicing, for protein production</li>
-      <li>Protein NMR advises</li>
+      <li>Protein ligation by <em>trans</em>-splicing, for protein production</li>
+      <li>Protein NMR advice</li>
       <li>NMR measurement</li>
     </ul>
     <p style="margin-top:14px;"><strong>For consulting inquiries, please get in touch using the email below.</strong></p>
@@ -85,12 +98,16 @@
     <div class="contact-grid">
       <div>
         <strong>Email</strong>
-        iwai&nbsp;-at-&nbsp;ligsciss&nbsp;-dot-&nbsp;com
+        <a id="mail" href="#">iwai&nbsp;-at-&nbsp;ligsciss&nbsp;-dot-&nbsp;com</a>
+        <script>
+          (function(){var u="iwai",d="ligsciss.com",a=document.getElementById("mail");
+          a.href="mailto:"+u+"@"+d; a.textContent=u+"@"+d;})();
+        </script>
       </div>
       <div>
         <strong>ORCID</strong>
         <a href="https://orcid.org/0000-0001-7376-5264" style="display:inline-flex; align-items:center; gap:6px; text-decoration:none;">
-          <img src="images/orcid.png" alt="ORCID iD" width="20" height="20" />
+          <img src="https://hiiwai.github.io/images/orcid.png" alt="ORCID iD" width="20" height="20" />
           https://orcid.org/0000-0001-7376-5264
         </a>
       </div>
