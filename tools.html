@@ -48,6 +48,7 @@
   table.data th{text-align:left; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; padding:8px 10px 8px 0; border-bottom:2px solid var(--line);}
   table.data td{padding:8px 10px 8px 0; border-bottom:1px solid var(--line); vertical-align:top;}
   h3{font-size:15px; margin:22px 0 6px; color:var(--muted);}
+  code{font-family:ui-monospace,Menlo,monospace; font-size:13px; background:#eef1f4; padding:2px 5px; border-radius:4px;}
   a{color:var(--accent);}
   footer{border-top:1px solid var(--line); padding:22px 0 40px; color:var(--muted); font-size:13px;}
 </style>
@@ -73,7 +74,10 @@
   <section>
     <h2>Simple scripts</h2>
     <ul class="services">
-      <li><strong>nmrstar2xeasyhsqc</strong> &mdash; creates hsqc.peaks for XEASY from an NMR-STAR file</li>
+      <li><a href="https://hiiwai.github.io/tools/nmrstar2xeasy.awk"><strong>nmrstar2xeasy.awk</strong></a> &mdash; creates an HSQC peak list (hsqc.peaks) in XEASY format from an NMR-STAR file; assignments are written as comments.<br />
+      Use: <code>awk -f nmrstar2xeasy.awk bmr4769.bmr &gt; UBQ.peaks</code></li>
+      <li><a href="https://hiiwai.github.io/tools/PFactor.tar.gz"><strong>PFactor</strong></a> &mdash; C program (pfactLN.c) that calculates hydrogen-exchange protection factors from measured amide exchange rates, using the intrinsic rates of Bai <em>et al.</em>, Proteins 17:75&ndash;86 (1993). Includes the side-chain factor table and example input files.<br />
+      Use: <code>pfactLN H|L U|W pD Temp</code> (high/low salt, urea/water, corrected pD, temperature in K)</li>
     </ul>
   </section>
 
